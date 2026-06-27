@@ -3,7 +3,8 @@ module ip-speed
 go 1.26
 
 require (
-	github.com/caddyserver/certmagic v0.25.3
+	github.com/caddyserver/certmagic v0.25.4
+	github.com/libdns/dnsimple v0.5.0
 	github.com/quic-go/quic-go v0.59.1
 )
 
@@ -12,7 +13,6 @@ require (
 	github.com/dnsimple/dnsimple-go/v8 v8.0.0 // indirect
 	github.com/google/go-querystring v1.2.0 // indirect
 	github.com/klauspost/cpuid/v2 v2.3.0 // indirect
-	github.com/libdns/dnsimple v0.5.0 // indirect
 	github.com/libdns/libdns v1.1.1 // indirect
 	github.com/mholt/acmez/v3 v3.1.6 // indirect
 	github.com/miekg/dns v1.1.72 // indirect
